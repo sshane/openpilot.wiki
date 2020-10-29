@@ -10,6 +10,6 @@ Just git cherry-pick it! Of course you need to modify the line in `long_mpc.py` 
 Allow Gas Press
 ---
 
-With this commit, you can enable gas press without disengaging. The `unsafe_mode` setting has changed in 0.7.9/0.7.10 so here's what works now: https://github.com/ShaneSmiskol/openpilot/commit/f1c99e84998f55e62067a9873e631c57922b4c3c
+With this commit, you can enable gas press without disengaging. The `unsafe_mode` setting has changed in 0.7.9/0.7.10 so here's what works now: https://github.com/ShaneSmiskol/openpilot/commit/af20283da0982f091743a5a081432eda25989aa6
 
 This method of setting `unsafe_mode` is completely endorsed by comma and doesn't require changing any panda firmware code which is strongly discouraged.
