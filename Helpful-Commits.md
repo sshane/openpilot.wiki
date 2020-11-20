@@ -1,12 +1,3 @@
-Adjustable Following Distance
----
-
-Here is how you can add adjustable TR support to your fork: https://github.com/ShaneSmiskol/openpilot/commit/814176baecb35200cc82693ad84af082d119199c
-
-Just git cherry-pick it! Of course you need to modify the line in `long_mpc.py` to include a TR and optionally (but recommended) adjust the distance cost.
-
-[The line to adjust, simply add a float following distance as an extra argument.](https://github.com/commaai/openpilot/blob/9807361ef21e2d9a338ab1e858597b90fb8d9071/selfdrive/controls/lib/long_mpc.py#L94)
-
 Allow Gas Press
 ---
 
@@ -14,10 +5,10 @@ With this commit, you can enable gas press without disengaging. The `unsafe_mode
 
 This method of setting `unsafe_mode` is completely endorsed by comma and doesn't require changing any panda firmware code which is strongly discouraged.
 
-- Link: https://github.com/ShaneSmiskol/openpilot/commit/af20283da0982f091743a5a081432eda25989aa6
+- Link: https://github.com/ShaneSmiskol/openpilot/commit/d0a7c1fc334d644beace693b55f16b759f321200
 - Command:
     ```
-    git cherry-pick af20283da0982f091743a5a081432eda25989aa6
+    git cherry-pick d0a7c1fc334d644beace693b55f16b759f321200
     ```
 
 Support Grey Panda on 0.7.10+
@@ -30,6 +21,15 @@ I've gone through the pain of reverting and fixing merge conflicts on the master
     ```
     git cherry-pick 8a6af65430b4e21509d7bb16942bc594daf23218
     ```
+
+Adjustable Following Distance
+---
+
+Here is how you can add adjustable TR support to your fork: https://github.com/ShaneSmiskol/openpilot/commit/814176baecb35200cc82693ad84af082d119199c
+
+Just git cherry-pick it! Of course you need to modify the line in `long_mpc.py` to include a TR and optionally (but recommended) adjust the distance cost.
+
+[The line to adjust, simply add a float following distance as an extra argument.](https://github.com/commaai/openpilot/blob/9807361ef21e2d9a338ab1e858597b90fb8d9071/selfdrive/controls/lib/long_mpc.py#L94)
 
 ---
 # How To Cherry Pick These Commits
