@@ -16,10 +16,10 @@ Support Grey Panda on 0.7.10+
 
 I've gone through the pain of reverting and fixing merge conflicts on the master branch so you can easily cherry-pick this commit to your own fork! Since some cereal alerts were changed, to avoid cereal submodule issues I simply renamed the alerts in openpilot to match the `DEPRECATED` alert names. This cherry-picks in a breeze, if it doesn't let me know!
 
-- Link: https://github.com/ShaneSmiskol/openpilot/commit/8a6af65430b4e21509d7bb16942bc594daf23218
+- Link: https://github.com/ShaneSmiskol/openpilot/commit/6c579cd6c72c090b15b3eecd77c81b5adcdcb29a
 - Command:
     ```
-    git cherry-pick 8a6af65430b4e21509d7bb16942bc594daf23218
+    git cherry-pick 6c579cd6c72c090b15b3eecd77c81b5adcdcb29a
     ```
 
 Adjustable Following Distance
