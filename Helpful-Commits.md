@@ -11,15 +11,15 @@ This method of setting `unsafe_mode` is completely endorsed by comma and doesn't
     git cherry-pick d0a7c1fc334d644beace693b55f16b759f321200
     ```
 
-Support Grey Panda on 0.7.10+
+Support Grey (and White) Panda on 0.8.2+
 ---
 
-I've gone through the pain of reverting and fixing merge conflicts on the master branch so you can easily cherry-pick this commit to your own fork! Since some cereal alerts were changed, to avoid cereal submodule issues I simply renamed the alerts in openpilot to match the `DEPRECATED` alert names. This cherry-picks in a breeze, if it doesn't let me know!
+Simply cherry-pick this commit to revert all changes that make the grey and white pandas unsupported. This commit was done on the `devel` branch of openpilot, so any non-master branch should cherry-pick in a breeze (`master` should too, but tests may no longer work).
 
-- Link: https://github.com/ShaneSmiskol/openpilot/commit/6c579cd6c72c090b15b3eecd77c81b5adcdcb29a
+- Link: https://github.com/ShaneSmiskol/openpilot/commit/0080c76ed5359b17c4e832760dc960d00d809070
 - Command:
     ```
-    git cherry-pick 6c579cd6c72c090b15b3eecd77c81b5adcdcb29a
+    git cherry-pick 0080c76ed5359b17c4e832760dc960d00d809070
     ```
 
 Adjustable Following Distance
