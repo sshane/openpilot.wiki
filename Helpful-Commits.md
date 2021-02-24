@@ -39,8 +39,4 @@ Just git cherry-pick it! Of course you need to modify the line in `long_mpc.py` 
     git remote add shanesmiskol https://github.com/ShaneSmiskol/openpilot
     git fetch shanesmiskol
     ```
-2. Now that you fetched my repository locally, you can use the `git cherry-pick` command on any commit here! For example, to support grey panda, run the following:
-    ```bash
-    git cherry-pick 8a6af65430b4e21509d7bb16942bc594daf23218
-    ```
-    If you're lucky and there are no merge conflicts, simply push; a merge commit has already been made. Else, resolve the conflicts and commit and push!
+2. Now that you fetched my repository locally, you can use the `git cherry-pick` command on any commit here! If you're lucky and there are no merge conflicts, simply push; a merge commit has already been made. Else, resolve the conflicts and commit and push!
