@@ -25,7 +25,7 @@ Simply cherry-pick this commit to revert all changes that make the grey and whit
 Adjustable Following Distance
 ---
 
-Here is how you can add adjustable TR support to your fork: https://github.com/ShaneSmiskol/openpilot/commit/814176baecb35200cc82693ad84af082d119199c
+Here is how you can add adjustable TR support to your fork: https://github.com/ShaneSmiskol/openpilot-archve/commit/814176baecb35200cc82693ad84af082d119199c
 
 Just git cherry-pick it! Of course you need to modify the line in `long_mpc.py` to include a TR and optionally (but recommended) adjust the distance cost.
 
