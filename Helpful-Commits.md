@@ -22,7 +22,7 @@ Simply cherry-pick this commit to revert all changes that make the grey and whit
     git cherry-pick 0080c76ed5359b17c4e832760dc960d00d809070
     ```
 
-Adjustable Following Distance
+Adjustable Following Distance (up to 0.8.9)
 ---
 
 Here is how you can add adjustable TR support to your fork: https://github.com/sshane/openpilot-archive/commit/814176baecb35200cc82693ad84af082d119199c
