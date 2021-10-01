@@ -5,7 +5,7 @@ With this commit, you can enable gas press without disengaging. The `unsafe_mode
 
 This method of setting `unsafe_mode` is completely endorsed by comma and doesn't require changing any panda firmware code which is strongly discouraged.
 
-- Link: https://github.com/ShaneSmiskol/openpilot-archive/commit/af0c4581784bcf6750e6d7a7d51ae5ad46d7585e
+- Link: https://github.com/sshane/openpilot-archive/commit/af0c4581784bcf6750e6d7a7d51ae5ad46d7585e
 - Command:
     ```
     git cherry-pick af0c4581784bcf6750e6d7a7d51ae5ad46d7585e
