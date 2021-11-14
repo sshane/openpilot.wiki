@@ -11,6 +11,18 @@ This method of setting `unsafe_mode` is completely endorsed by comma and doesn't
     git cherry-pick af0c4581784bcf6750e6d7a7d51ae5ad46d7585e
     ```
 
+Adjustable Following Distance (from 0.8.10+)
+---
+
+In this version, the MPC library moved from ACADO to ACADOS, which is a much simpler library for writing MPCs, with everything defined in Python and compiled on-device. However this meant the previous method of changing the following distance was no longer valid, and the relatively safe costs found for each following distance no longer applicable.
+
+The new costs tuned for this new MPC library are arbitrary at best, however it can pass all [test_longitudinal.py](https://github.com/commaai/openpilot/blob/04cf12cb0064f42e507fd6ae907564cecf140d28/selfdrive/test/longitudinal_maneuvers/test_longitudinal.py) tests down to 1.2 seconds, so that is what the desired TR is clipped to by default. This branch offers no warranty that your car will always brake in time, so as always, *always* pay attention!
+
+Just cherry-pick this commit on branches with ACADOS: https://github.com/sshane/openpilot/commit/41fc77f65b6718caa9830e206f8a01757da55157
+
+# Outdated
+These picks may still work, but you will need to do extra work resolving conflicts on newer versions. They should still work on the versions posted however.
+
 Support Grey (and White) Panda on 0.8.2+
 ---
 
@@ -21,15 +33,6 @@ Simply cherry-pick this commit to revert all changes that make the grey and whit
     ```
     git cherry-pick 0080c76ed5359b17c4e832760dc960d00d809070
     ```
-
-Adjustable Following Distance (from 0.8.10+)
----
-
-In this version, the MPC library moved from ACADO to ACADOS, which is a much simpler library for writing MPCs, with everything defined in Python and compiled on-device. However this meant the previous method of changing the following distance was no longer valid, and the relatively safe costs found for each following distance no longer applicable.
-
-The new costs tuned for this new MPC library are arbitrary at best, however it can pass all [test_longitudinal.py](https://github.com/commaai/openpilot/blob/04cf12cb0064f42e507fd6ae907564cecf140d28/selfdrive/test/longitudinal_maneuvers/test_longitudinal.py) tests down to 1.2 seconds, so that is what the desired TR is clipped to by default. This branch offers no warranty that your car will always brake in time, so as always, *always* pay attention!
-
-Just cherry-pick this commit on branches with ACADOS: https://github.com/sshane/openpilot/commit/41fc77f65b6718caa9830e206f8a01757da55157
 
 Adjustable Following Distance (up to 0.8.9)
 ---
