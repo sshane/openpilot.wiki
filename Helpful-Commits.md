@@ -8,6 +8,7 @@ This method of setting `unsafe_mode` is completely endorsed by comma and doesn't
 - Link: https://github.com/sshane/openpilot/commit/af0c4581784bcf6750e6d7a7d51ae5ad46d7585e
 - Command:
     ```
+    git fetch https://github.com/sshane/openpilot support-grey-panda --depth 2
     git cherry-pick af0c4581784bcf6750e6d7a7d51ae5ad46d7585e
     ```
 
@@ -23,7 +24,7 @@ Just cherry-pick this commit on branches with ACADOS.
 - Link: https://github.com/sshane/openpilot/commit/41fc77f65b6718caa9830e206f8a01757da55157
 - Commands:
     ```
-    git fetch https://github.com/sshane/openpilot/ acados-TR-support --depth 2
+    git fetch https://github.com/sshane/openpilot acados-TR-support --depth 2
     git cherry-pick 41fc77f65b6718caa9830e206f8a01757da55157
     ```
 
